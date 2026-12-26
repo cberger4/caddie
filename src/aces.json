@@ -1,0 +1,92 @@
+[
+  {
+    "hole": 4,
+    "id": "93JGC-LRPwk",
+    "result": 510,
+    "wind": 22,
+    "direction": "↗",
+    "club": "3-Wood",
+    "bar": null,
+    "note": "3I appeared earlier. The bar changes between previews, so power is unresolved."
+  },
+  {
+    "hole": 4,
+    "id": "fdf8BKohhHw",
+    "result": 1430,
+    "wind": 17,
+    "direction": "↙",
+    "club": "3I",
+    "bar": 3.6,
+    "note": "The last tee view shows a long iron. Check your own front edge."
+  },
+  {
+    "hole": 11,
+    "id": "_7oFEpP9nis",
+    "result": 890,
+    "wind": 9,
+    "direction": "↖",
+    "club": "5I",
+    "bar": 2.9,
+    "note": "An earlier frame shows 7I. The final selection visible before flight is 5I."
+  },
+  {
+    "hole": 11,
+    "id": "mGMuwFqAWX8",
+    "result": 620,
+    "wind": 0,
+    "direction": "–",
+    "club": "5I",
+    "bar": 3.0,
+    "note": "Calm reference. The pin distance is missing from the sampled tee frames."
+  },
+  {
+    "hole": 13,
+    "id": "mGMuwFqAWX8",
+    "result": 1350,
+    "wind": 17,
+    "direction": "←",
+    "club": "3-Wood",
+    "bar": null,
+    "note": "Only the setup and early swing are visible before the result."
+  },
+  {
+    "hole": 13,
+    "id": "DNePdOaS3pM",
+    "result": 1050,
+    "wind": 4,
+    "direction": "↖",
+    "club": "5I",
+    "bar": 3.2,
+    "note": "Match the actual pin before comparing power."
+  },
+  {
+    "hole": 20,
+    "id": "I2_CPAQISZQ",
+    "result": 70,
+    "wind": 6,
+    "direction": "↖",
+    "club": "3-Wood",
+    "bar": 2.3,
+    "note": "The club changed from 3I. Compare release room before using a wood."
+  },
+  {
+    "hole": 20,
+    "id": "6grbXgYqonM",
+    "result": 240,
+    "wind": 9,
+    "direction": "↖",
+    "club": "3I",
+    "bar": 3.3,
+    "note": "An earlier frame shows 5I. Allow room for the bounce."
+  },
+  {
+    "hole": 22,
+    "id": "DBBFBF7XaLM",
+    "result": 970,
+    "wind": 11,
+    "direction": "↗",
+    "club": "3I",
+    "bar": 3.6,
+    "note": "Check the front water carry. The sampled flight reaches the green."
+  }
+]

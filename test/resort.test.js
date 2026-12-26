@@ -102,3 +102,22 @@ test("3-Wood switch also controls automatic suggestions, lock, wind and reset", 
   assert.deepEqual(windRead(4, 90, "3-Wood").squares, [4, 6]);
   assert.equal(restoreBag(bag)[5].enabled, false);
 });
+import film from "../src/aces.json" with { type: "json" };
+test("Resort observations remain separate from calculated shots", () => {
+  assert.deepEqual(
+    levels,
+    [0, 2, 4, 6, 9, 11, 13, 15, 17, 20, 22, 24, 26, 29, 31, 33],
+  );
+  assert.equal(windRead(17, 90, "5I").level, 8);
+  assert.equal(windRead(26, 90, "3I").band, "Red");
+  assert.equal(windRead(34, 90, "3I"), null);
+  assert.equal(new Set(film.map((x) => x.id + x.result)).size, 9);
+  for (const x of film) {
+    assert.equal(resort[x.hole - 1].p, 3);
+    assert.ok(
+      levels.includes(x.wind) &&
+        names.includes(x.club) &&
+        x.id !== "qUI9spLlXds",
+    );
+  }
+});

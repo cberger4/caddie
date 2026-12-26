@@ -785,3 +785,26 @@ html {
   border-radius: 6px;
   font-weight: 850;
 }
+.wind .hudPresets {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 4px;
+}
+.wind .hudPresets button {
+  min-width: 0;
+  padding: 0;
+  min-height: 39px;
+}
+.film .clip {
+  border-top: 1px solid var(--edge);
+  padding: 14px 0;
+  font-size: 14px;
+}
+.film .clip p {
+  margin: 6px 0;
+}
+.film .clip a {
+  color: var(--active);
+  display: inline-block;
+  padding: 7px 0;
+}

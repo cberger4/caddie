@@ -27,6 +27,7 @@ import { resort as holes, migratePrefs } from "./services/courses";
 import { levels, launchRisk } from "./services/coaching";
 import { Lessons, Squares, Putting, Swing } from "./Coach";
 import { sources } from "./db.json";
+import { MatchFilm } from "./MatchFilm";
 import Course from "./Course";
 import { clubs, lies, restoreBag, currentShot } from "./services/clubs";
 import { solve, target, putt, modes, windBands } from "./services/shots";
@@ -182,6 +183,9 @@ function Guide({ choose, bag, unit }) {
   return (
     <main>
       <h1>Field guide · {holes.length} holes</h1>
+      <article>
+        <MatchFilm />
+      </article>
       <Lessons />
       <article>
         <h2>Resort · carry by dot</h2>
@@ -329,8 +333,8 @@ function Settings({ bag, setBag, unit, setUnit, toggleWood }) {
           Include 3-Wood
         </label>
         <p>
-          Match the clubs on your screen. The 3-Wood is community reported [50,
-          53].
+          Match the clubs on your screen. The 3-Wood is visible in the hole 20
+          footage in Guide.
         </p>
         {bag.map(
           (c, i) =>
@@ -890,8 +894,8 @@ function App() {
                     {field("angle", "Angle", "°", 0, 359.99)}
                   </div>
                 </div>
-                <div className="presets">
-                  {[4, 11, 18, 22, 29, 33].map((x) => (
+                <div className="presets hudPresets">
+                  {levels.map((x) => (
                     <button
                       key={x}
                       aria-pressed={s.wind === x}
@@ -919,10 +923,11 @@ function App() {
                     }}
                   />
                   <p>
-                    Example mph by level, using 6 mph for level 3. Blue 1–5,
-                    yellow 6–10, red 11–15. The tutorial treats 6 to 9 mph as
-                    level 3 to 4, about 33% more. Yard estimates still use
-                    entered mph.
+                    Presets are observed HUD readings. Level mapping is
+                    inferred. Other values use the nearest preset up to 33 mph.
+                    Blue 1–5, yellow 6–10, red 11–15. The tutorial treats 6 to 9
+                    mph as level 3 to 4, about 33% more. Yard estimates still
+                    use entered mph.
                   </p>
                   <p>
                     Count every light and dark stripe from the initial cup line.
@@ -1116,6 +1121,7 @@ function App() {
               <MapPin /> {h.group}
             </h2>
             <p>{h.note}</p>
+            <MatchFilm hole={h.n} wind={s.wind} />
             {!green && shot && (
               <>
                 <p>
