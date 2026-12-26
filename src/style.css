@@ -714,3 +714,25 @@ form {
 html {
   scroll-padding: 64px 0 96px;
 }
+
+.read {
+  background: var(--soft);
+  border-left: 4px solid var(--active);
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.tick {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.tick input {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  accent-color: var(--active);
+}

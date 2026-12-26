@@ -3,7 +3,7 @@ export const modes = ["Protect", "Compete", "Attack"];
 export function target(h, m) {
   return h.p === 3
     ? h.y
-    : h.n === 19
+    : h.t === "Split river"
       ? [155, 220, 245][m]
       : h.p === 5
         ? [205, 240, 260][m]
@@ -24,6 +24,7 @@ export function solve(input, bag = clubs) {
     back = 0,
     side = 0,
     spin = "Auto",
+    rollback = 0,
     lock = "",
     mode = 1,
   } = input;
@@ -35,7 +36,7 @@ export function solve(input, bag = clubs) {
     angle >= 0 &&
     angle < 360 &&
     distance + cost > 0 &&
-    Math.min(front, back, side) >= 0
+    Math.min(front, back, side, rollback) >= 0
   ))
     return null;
   const rad = (angle * Math.PI) / 180;
@@ -54,20 +55,24 @@ export function solve(input, bag = clubs) {
       const aim = -Math.asin(x),
         forward = Math.cos(aim) + y,
         run = (check ? 0 : roll * slope) / base;
+      const pull = check ? +rollback : 0;
       const dots = Math.min(
           limit,
-          (4 * (distance + cost)) / (base * (forward + run)),
+          (4 * (distance + cost + pull)) / (base * (forward + run)),
         ),
         flat = (base * dots) / 4;
       const carry = Math.max(0, flat * forward - cost),
-        total = carry + flat * run,
+        total = Math.max(0, carry + flat * run - pull),
+        far = Math.max(carry, total),
         drift = x * flat;
       const margin = flat * 0.002 * wind + base / 40,
         short = total < distance - 0.001,
-        blocked = (front > 0 && carry <= front) || (back > 0 && total >= back);
+        blocked =
+          (front > 0 && Math.min(carry, total) <= front) ||
+          (back > 0 && far >= back);
       const thin =
-        (front > 0 && carry - front <= margin) ||
-        (back > 0 && back - total <= margin) ||
+        (front > 0 && Math.min(carry, total) - front <= margin) ||
+        (back > 0 && back - far <= margin) ||
         (side > 0 && side <= margin);
       return {
         i,
@@ -79,7 +84,7 @@ export function solve(input, bag = clubs) {
         gaps: (Math.abs(drift) * 4) / base,
         carry,
         total,
-        roll: flat * run,
+        roll: total - carry,
         margin,
         short,
         blocked,

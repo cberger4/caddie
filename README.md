@@ -38,3 +38,12 @@ For production, run `npm run build` and serve the contents of `dist/` on any sta
 This independent guide uses estimated coefficients. No independent gameplay trials establish real shot error. The club service chooses the shortest capable candidate that meets the entered longitudinal limits, or reports a blocked or short result. The model assumes linear map marks, proportional wind response and simplified roll. Curves, tree collisions, exact hazard boundaries and pin coordinates are outside the model. The 0–60 mph input range is a stress-test range. Club scales, route lengths and the 14 ft putting scale need personal calibration. The workbook and PDFs describe the underlying model and earlier validation. See the Guide tab for sources.
 
 This project is unaffiliated with Nintendo.
+
+## Resort edition
+
+New installations open on the 27-hole Switch 2 course. Existing Switch profiles open on Original · 21. Change editions above the hole selector. Original holes 19, 20 and 21 correspond to Resort 24, 23 and 25. Hole 23 has a longer tee and a new par. Unmatched holes return to 1 on the original course. The layouts also cover the 21 holes of Wii Sports Resort. The calculator uses Switch estimates and does not simulate Wii physics.
+
+- `src/services/courses.js` combines 18 shared holes and nine Special layouts. Course notes and estimated targets are separate. Enter live yardage on 26. Original survival scoring, workbook and PDF downloads remain original-edition references.
+- `src/Coach.jsx` links the seven chapters of [NWN Aidan’s tutorial](https://youtu.be/iHAGdN7Pv7A). The six pin labels are personal memory slots. Calibration is separate between editions. Old log entries retain original numbering.
+- `src/services/coaching.js` estimates level by rounding mph divided by 2.236936, then scales the creator's crosswind ranges by the absolute sine of direction. The level dropdown uses illustrative mph values. Three dots as the near-full cutoff is an app heuristic. Use one aiming reference only. Direction, square projection and skim warnings are practice aids. The degree-based predictor remains independent.
+- Measured pullback adds that many yards to the required carry for checked shots. Hazard checks include both endpoints. The default is zero. Curves and launch rolls have no calibrated distance model.
