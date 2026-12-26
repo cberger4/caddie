@@ -1,18 +1,22 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { resort, original, switchHole } from "../src/services/courses.js";
+import { resort, migratePrefs } from "../src/services/courses.js";
 import { solve, target } from "../src/services/shots.js";
 import { levels, windRead, launchRisk } from "../src/services/coaching.js";
 test("Edition mapping and expanded course", () => {
-  assert.equal(original.length, 21);
   assert.equal(resort.length, 27);
   assert.deepEqual(
     resort.slice(18).map((h) => h.p),
     [4, 3, 5, 3, 5, 4, 4, 3, 5],
   );
-  for (const h of original)
-    assert.equal(switchHole(switchHole(h.n, true), false), h.n);
-  assert.equal(switchHole(26, false), 1);
+  for (const [old, n] of [
+    [19, 24],
+    [20, 23],
+    [21, 25],
+  ]) {
+    assert.equal(migratePrefs({ hole: old }).hole, n);
+    assert.equal(migratePrefs({ hole: old, edition: "resort" }).hole, old);
+  }
   assert.equal(target(resort[25], 1), null);
   assert.equal(target(resort[23], 0), 155);
   assert.equal(target(resort[18], 0), 180);
@@ -28,6 +32,7 @@ test("Edition mapping and expanded course", () => {
             wind,
             angle,
           });
+          assert.ok(names.includes(o.name));
           assert.ok(o.dots > 0 && o.dots <= 4 && Number.isFinite(o.aim));
         }
   }
@@ -58,5 +63,42 @@ test("Pullback cannot bypass the far edge and launch risk depends on bounce", ()
   assert.equal(r.total, 95);
   assert.ok(r.blocked);
   assert.ok(!launchRisk(r, { transfer: true }));
-  assert.ok(launchRisk(solve({ distance: 160, lock: 9 }), {}));
+  assert.ok(launchRisk(solve({ distance: 160, lock: 6 }), {}));
+});
+import { clubs, restoreBag, currentShot } from "../src/services/clubs.js";
+const names = ["Wedge", "9I", "7I", "5I", "3I", "3-Wood", "Driver"];
+test("Resort-only bag, history and course descriptions", () => {
+  const stale = ["4I", "6I", "8I", "Spoon"].map((name) => ({
+    name,
+    carry: 100,
+    wind: 0,
+    roll: 0,
+  }));
+  const bag = restoreBag([
+    ...stale,
+    { name: "5I", carry: 167, wind: 0.4, roll: 4, canCheck: false },
+  ]);
+  assert.deepEqual(
+    clubs.map((c) => c.name),
+    names,
+  );
+  assert.deepEqual(
+    bag.map((c) => c.name),
+    names,
+  );
+  assert.equal(bag[3].carry, 167);
+  assert.equal(bag[3].canCheck, true);
+  assert.equal(solve({ distance: 96 }, stale), null);
+  for (const c of stale)
+    assert.equal(currentShot({ ...c, edition: "resort" }), false);
+  assert.ok(currentShot({ club: "Putter", edition: "resort" }));
+  assert.doesNotMatch(JSON.stringify(resort), /spoon|[468](?:I\b|[- ]iron)/i);
+});
+test("3-Wood switch also controls automatic suggestions, lock, wind and reset", () => {
+  const bag = restoreBag([{ name: "3-Wood", enabled: false }]);
+  assert.equal(solve({ distance: 220 }).name, "3-Wood");
+  assert.equal(solve({ distance: 220 }, bag).name, "Driver");
+  assert.equal(solve({ distance: 220, lock: 5 }, bag), null);
+  assert.deepEqual(windRead(4, 90, "3-Wood").squares, [4, 6]);
+  assert.equal(restoreBag(bag)[5].enabled, false);
 });

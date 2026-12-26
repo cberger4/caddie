@@ -9,7 +9,7 @@ const chapters = [
   [
     97,
     "Predictable rollout",
-    "On Switch and Switch 2, lift slowly until the white backswing line hovers at your intended dots. Keep a smooth tempo through impact. Even on a chip, finish fully to avoid accidental spin.",
+    "Lift slowly until the white backswing line hovers at your intended dots. Keep a smooth tempo through impact. Even on a chip, finish fully to avoid accidental spin.",
   ],
   [
     182,
@@ -173,7 +173,7 @@ export function Swing({ s, shot, h, change, select, field }) {
     </>
   );
 }
-export function Putting({ s, resort, change }) {
+export function Putting({ s, change }) {
   return (
     <>
       <p>
@@ -190,11 +190,9 @@ export function Putting({ s, resort, change }) {
       </label>
       {s.shortPutt && (
         <p>
-          {resort
-            ? "Optional alternative · try about one dot, just outside the " +
-              (s.breaks > 0 ? "left" : s.breaks < 0 ? "right" : "high") +
-              " lip. This replaces the standard read above."
-            : "Allow a wider break. The original Switch may reduce a firm stroke to around half a dot."}
+          {"Optional alternative · try about one dot, just outside the " +
+            (s.breaks > 0 ? "left" : s.breaks < 0 ? "right" : "high") +
+            " lip. This replaces the standard read above."}
         </p>
       )}
     </>

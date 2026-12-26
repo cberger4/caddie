@@ -23,12 +23,12 @@ import {
 } from "lucide-react";
 import "@fontsource-variable/manrope";
 import "./style.css";
-import { original, resort as expanded, switchHole } from "./services/courses";
+import { resort as holes, migratePrefs } from "./services/courses";
 import { levels, launchRisk } from "./services/coaching";
 import { Lessons, Squares, Putting, Swing } from "./Coach";
-import { aces, sources } from "./db.json";
+import { sources } from "./db.json";
 import Course from "./Course";
-import { clubs, lies } from "./services/clubs";
+import { clubs, lies, restoreBag, currentShot } from "./services/clubs";
 import { solve, target, putt, modes, windBands } from "./services/shots";
 import { load, save, exportCSV } from "./services/storage";
 const nav = [
@@ -177,31 +177,45 @@ function Meter({ dots, limit = 4 }) {
     </div>
   );
 }
-function Guide({ choose, holes }) {
+function Guide({ choose, bag, unit }) {
   const [query, search] = useState("");
   return (
     <main>
       <h1>Field guide · {holes.length} holes</h1>
       <Lessons />
       <article>
-        <h2>Original Switch references</h2>
-        {[
-          ["FieldGuide.pdf", "Full guide & research"],
-          ["WindCard.pdf", "Wind chart"],
-          ["HoleCard.pdf", "All 21 holes"],
-          ["PocketCard.pdf", "Pocket card"],
-          ["Survival.xlsx", "Excel workbook"],
-        ].map(([file, name]) => (
-          <a
-            key={file}
-            className="line"
-            href={window.fairwayFiles?.[file] || "./guides/" + file}
-            download={file}
-          >
-            {name}
-            <Download size={17} />
-          </a>
-        ))}
+        <h2>Resort · carry by dot</h2>
+        <p>
+          Estimated flat carry in yards with no wind. Roll is the additional
+          four-dot distance on level ground. Use the live meter to check your
+          club.
+        </p>
+        <table className="scales">
+          <thead>
+            <tr>
+              {["Club", "1", "2", "3", "4", "Roll"].map((x) => (
+                <th key={x}>{x}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {bag
+              .filter((c) => c.enabled)
+              .map((c) => (
+                <tr key={c.name}>
+                  <th>{c.name}</th>
+                  {[1, 2, 3, 4].map((d) => (
+                    <td key={d}>{fmt((c.carry * d) / 4)}</td>
+                  ))}
+                  <td>{c.roll}</td>
+                </tr>
+              ))}
+          </tbody>
+        </table>
+        <p>
+          Putter · {unit} ft per dot on level ground. Adjust carry, wind, roll
+          and putting pace in Settings.
+        </p>
       </article>
       <article>
         <h2>Course notes</h2>
@@ -243,32 +257,18 @@ function Guide({ choose, holes }) {
       <article>
         <h2>Match reference</h2>
         <details>
-          <summary>Survival strategy</summary>
+          <summary>Pro League decisions</summary>
           <p>
-            Two holes to reach the top five, two more to reach the top three,
-            then one final hole. Ties can change the cut. Closest to pin decides
-            a final tie.
+            Use the live standings and the cut shown on your screen. Protect a
+            qualifying score by aiming at the widest landing area. If a tie
+            keeps you in, avoid lines that require an extra bounce to clear
+            water.
           </p>
-          <p>Bogey 5 · Par 7 · Birdie 10 · Eagle 14 · Albatross 18</p>
           <p>
-            Three ahead? Par ties their birdie. Four behind? Eagle ties their
-            birdie. Protect the route that keeps the next stroke open.
+            When a safe score would eliminate you, compare the Attack line with
+            your tested shots on that pin. For closest to pin, enter the cup
+            distance and account for the full roll.
           </p>
-        </details>
-        <details>
-          <summary>Original Switch · reported aces</summary>
-          <p>
-            Player descriptions only. Missing inputs prevent exact replication.
-          </p>
-          {aces.map(([h, d, w, c, n, r], i) => (
-            <p key={i}>
-              <b>
-                Hole {h || "?"} · {d || "?"} yd · {c}
-              </b>
-              <br />
-              {w} · {n} [{r}]
-            </p>
-          ))}
         </details>
         <details>
           <summary>Assumptions & sources</summary>
@@ -296,7 +296,7 @@ function Guide({ choose, holes }) {
     </main>
   );
 }
-function Settings({ bag, setBag, unit, setUnit }) {
+function Settings({ bag, setBag, unit, setUnit, toggleWood }) {
   return (
     <main>
       <h1>Calibration</h1>
@@ -317,29 +317,49 @@ function Settings({ bag, setBag, unit, setUnit }) {
         <h2>Club distances</h2>
         <p>
           All starting values are estimates. Set flat four-dot carry in yards
-          and wind response in yards per mph per 100 yards of carry.
+          and wind response in yards per mph per 100 yards of carry. Roll is the
+          additional distance at four dots on flat ground.
         </p>
-        {bag.map((c, i) => (
-          <div key={i} className="tune">
-            <b>{c.name}</b>
-            {["carry", "wind"].map((k) => (
-              <Field
-                key={k}
-                label={k === "wind" ? "Wind rate" : "Carry"}
-                min={k === "wind" ? 0 : 1}
-                max={k === "wind" ? 1.4 : 500}
-                value={c[k]}
-                change={(v) =>
-                  setBag(bag.map((o, j) => (j === i ? { ...o, [k]: v } : o)))
-                }
-              />
-            ))}
-          </div>
-        ))}
+        <label className="tick">
+          <input
+            type="checkbox"
+            checked={bag.find((c) => c.name === "3-Wood").enabled}
+            onChange={(e) => toggleWood(e.target.checked)}
+          />{" "}
+          Include 3-Wood
+        </label>
+        <p>
+          Match the clubs on your screen. The 3-Wood is community reported [50,
+          53].
+        </p>
+        {bag.map(
+          (c, i) =>
+            c.enabled && (
+              <div key={i} className="tune">
+                <b>{c.name}</b>
+                {["carry", "wind", "roll"].map((k) => (
+                  <Field
+                    key={k}
+                    label={
+                      k === "wind" ? "Wind" : k === "roll" ? "Roll" : "Carry"
+                    }
+                    min={k === "carry" ? 1 : 0}
+                    max={k === "wind" ? 1.4 : k === "roll" ? 100 : 500}
+                    value={c[k]}
+                    change={(v) =>
+                      setBag(
+                        bag.map((o, j) => (j === i ? { ...o, [k]: v } : o)),
+                      )
+                    }
+                  />
+                ))}
+              </div>
+            ),
+        )}
         <button
           className="secondary"
           onClick={() => {
-            setBag(clubs);
+            setBag(clubs.map((c, i) => ({ ...c, enabled: bag[i].enabled })));
             setUnit(14);
           }}
         >
@@ -349,7 +369,9 @@ function Settings({ bag, setBag, unit, setUnit }) {
     </main>
   );
 }
-function Log({ log, setLog }) {
+function Log({ log: all, setLog }) {
+  const log = all.filter(currentShot);
+  const archive = all.filter((x) => !currentShot(x));
   let measured = log.filter((x) => x.unit === "yd" && x.actual !== "");
   return (
     <main>
@@ -379,13 +401,17 @@ function Log({ log, setLog }) {
           <Download />
           Export CSV
         </button>
+        {!!archive.length && (
+          <button className="secondary" onClick={() => exportCSV(archive)}>
+            Export older records ({archive.length})
+          </button>
+        )}
       </article>
       {log.map((r, i) => (
         <article key={r.date}>
           <div className="line">
             <b>
-              {r.edition === "resort" ? "Resort" : "Original"} {r.hole}{" "}
-              {r.slot && "· Pin " + r.slot} · {r.club}
+              Resort {r.hole} {r.slot && "· Pin " + r.slot} · {r.club}
             </b>
             <small>{new Date(r.date).toLocaleDateString()}</small>
           </div>
@@ -401,7 +427,7 @@ function Log({ log, setLog }) {
             className="plain"
             onClick={() => {
               if (confirm("Delete this shot?"))
-                setLog(log.filter((_, j) => i !== j));
+                setLog(all.filter((x) => x !== r));
             }}
           >
             Delete
@@ -413,21 +439,13 @@ function Log({ log, setLog }) {
 }
 function App() {
   const [tab, setTab] = useState(0),
-    [prefs, setPrefs] = useState(() =>
-      load("prefs", {
-        dark: false,
-        hole: 1,
-        mode: 1,
-        spin: "Auto",
-        edition: "resort",
-      }),
+    [prefs, setPrefs] = useState(() => migratePrefs(load("prefs", {}))),
+    edition = "resort",
+    prefix = "resort-",
+    [bag, setBag] = useState(() =>
+      restoreBag(load("resort-bag-v2", load("resort-clubs", []))),
     ),
-    resort = prefs.edition === "resort",
-    edition = resort ? "resort" : "original",
-    prefix = resort ? "resort-" : "",
-    holes = resort ? expanded : original,
-    [bag, setBag] = useState(() => load(prefix + "clubs", clubs)),
-    [unit, setUnit] = useState(() => load(prefix + "unit", 14)),
+    [unit, setUnit] = useState(() => load("resort-unit", 14)),
     [log, setLog] = useState(() =>
       load("log", []).map((x) => ({ edition: "original", ...x })),
     ),
@@ -437,11 +455,15 @@ function App() {
     [form, setForm] = useState(null);
   const ready = bag.every(
     (c) =>
-      c.carry > 0 &&
-      c.carry <= 500 &&
-      c.wind !== "" &&
-      c.wind >= 0 &&
-      c.wind <= 1.4,
+      !c.enabled ||
+      (c.carry > 0 &&
+        c.carry <= 500 &&
+        c.wind !== "" &&
+        c.wind >= 0 &&
+        c.wind <= 1.4 &&
+        c.roll !== "" &&
+        c.roll >= 0 &&
+        c.roll <= 100),
   );
   useEffect(() => {
     document.documentElement.dataset.theme = prefs.dark ? "dark" : "light";
@@ -450,7 +472,7 @@ function App() {
         save("prefs", prefs),
         save(prefix + "unit", unit),
         save("log", log),
-        ready && save(prefix + "clubs", bag),
+        ready && save("resort-bag-v2", bag),
       ].every(Boolean),
     );
   }, [prefs, bag, unit, log, ready]);
@@ -464,13 +486,18 @@ function App() {
     set({ ...s, [key]: v, ...(key === "lock" ? { mapY: 0, mapDots: 0 } : {}) });
     if (["mode", "spin"].includes(key)) setPrefs({ ...prefs, [key]: v });
   }
-  function choose(n, next = edition) {
-    if (next !== edition) {
-      const key = next === "resort" ? "resort-" : "";
-      setBag(load(key + "clubs", clubs));
-      setUnit(load(key + "unit", 14));
-    }
-    setPrefs({ ...prefs, edition: next, hole: n });
+  function toggleWood(enabled) {
+    if (bag[s.lock]?.name === "3-Wood" && !enabled) change("lock", "");
+    setBag(
+      bag.map((c) =>
+        c.name === "3-Wood"
+          ? { ...restoreBag([c]).find((x) => x.name === c.name), enabled }
+          : c,
+      ),
+    );
+  }
+  function choose(n) {
+    setPrefs({ ...prefs, edition, hole: n });
     set({ ...initial, mode: prefs.mode, spin: prefs.spin });
     setGreen(false);
     go(0);
@@ -534,7 +561,7 @@ function App() {
           : shot.thin
             ? "Little clearance. Try a wider lane."
             : s.spin === "Check" && !shot.check
-              ? "Woods cannot backspin. Normal release shown."
+              ? "Model uses normal release for woods."
               : shot.check && s.slope > 1
                 ? "Downhill spin may not stop."
                 : s.lie === "Tee"
@@ -630,9 +657,7 @@ function App() {
       )}
       <div className="heading">
         <div>
-          <small>
-            {resort ? "SWITCH 2 · SPORTS RESORT" : "SWITCH SPORTS GOLF"}
-          </small>
+          <small>SWITCH 2 · SPORTS RESORT · 27 HOLES</small>
           <h1>Shot planner</h1>
         </div>
         <button className="plain" onClick={() => choose(h.n)}>
@@ -642,19 +667,6 @@ function App() {
       </div>
       <div className="layout">
         <section>
-          <div className="segments">
-            {["resort", "original"].map((k) => (
-              <button
-                key={k}
-                aria-pressed={edition === k}
-                onClick={() => {
-                  if (k !== edition) choose(switchHole(h.n, k === "resort"), k);
-                }}
-              >
-                {k === "resort" ? "Resort · 27" : "Original · 21"}
-              </button>
-            ))}
-          </div>
           <div className="holes">
             <button
               aria-label="Previous hole"
@@ -668,10 +680,17 @@ function App() {
                 value={h.n}
                 onChange={(e) => choose(+e.target.value)}
               >
-                {holes.map((o) => (
-                  <option key={o.n} value={o.n}>
-                    Hole {o.n} · {o.t}
-                  </option>
+                {["Resort", "Classic", "Special"].map((name, i) => (
+                  <optgroup
+                    key={name}
+                    label={name + " · " + (9 * i + 1) + "–" + (9 * i + 9)}
+                  >
+                    {holes.slice(9 * i, 9 * i + 9).map((o) => (
+                      <option key={o.n} value={o.n}>
+                        Hole {o.n} · {o.t}
+                      </option>
+                    ))}
+                  </optgroup>
                 ))}
               </select>
               <ChevronDown size={16} />
@@ -768,14 +787,14 @@ function App() {
           {green ? (
             <article>
               <h2>Green read</h2>
-              <Putting {...{ s, resort, change }} />
+              <Putting {...{ s, change }} />
               <div className="pair">
                 {field("feet", "To cup", "ft", 0.1)}
                 {field("pace", "Pace adjustment", "ft", -100)}
               </div>
               {field("breaks", "Break in cups (+ right)", "", -50, 50)}
               <p>
-                Press B to check slope. Add pace uphill, subtract downhill.
+                Check the green overlay. Add pace uphill, subtract downhill.
                 Enter the expected break and aim the opposite way. Use the
                 visible dots first.
               </p>
@@ -918,9 +937,51 @@ function App() {
                   {select("spin", "Spin", ["Auto", "Normal", "Check"])}
                   {select("lock", "Club", [
                     ["", "Auto"],
-                    ...clubs.map((c, i) => [i, c.name]),
+                    ...bag.flatMap((c, i) => (c.enabled ? [[i, c.name]] : [])),
                   ])}
                 </div>
+                {shot && (
+                  <details>
+                    <summary>Compare clubs · {distance} yd</summary>
+                    <p>
+                      Tap a club to lock it. Each row uses the same wind, lie
+                      and hazard limits. Only the current lock uses your map
+                      override.
+                    </p>
+                    {bag.map((c, i) => {
+                      if (!c.enabled) return null;
+                      const alt = solve(
+                        {
+                          ...opts,
+                          lock: i,
+                          mapY: String(i) === String(s.lock) ? opts.mapY : 0,
+                        },
+                        bag,
+                      );
+                      return (
+                        alt && (
+                          <button
+                            key={c.name}
+                            className="compare"
+                            aria-pressed={shot.i === i}
+                            onClick={() => {
+                              if (String(i) !== String(s.lock))
+                                change("lock", String(i));
+                            }}
+                          >
+                            <b>{c.name}</b>
+                            <span>
+                              {fmt(alt.dots, 2)} dots · {aim(alt.aim)}
+                              <br />
+                              {fmt(alt.carry)} carry · {fmt(alt.total)} total
+                            </span>
+                            <small>{alt.risk}</small>
+                          </button>
+                        )
+                      );
+                    })}
+                  </details>
+                )}
                 <Swing {...{ s, shot, h, change, select, field }} />
                 <details>
                   <summary>Slopes & hazards</summary>
@@ -986,10 +1047,12 @@ function App() {
                   <summary>Compare routes</summary>
                   {modes.map((m, i) => {
                     let d = s.distance ?? target(h, i),
-                      o = solve(
-                        { ...opts, mode: i, distance: d, lock: "", mapY: 0 },
-                        ready ? bag : clubs,
-                      );
+                      o =
+                        ready &&
+                        solve(
+                          { ...opts, mode: i, distance: d, lock: "", mapY: 0 },
+                          bag,
+                        );
                     return (
                       o && (
                         <p key={i}>
@@ -1010,33 +1073,28 @@ function App() {
               </article>
             </>
           )}
-          {resort && (
-            <article>
-              {select("slot", "Pin notebook", [
-                ["", "No pin assigned"],
-                ...range(6).map((i) => [String(i + 1), "Pin " + (i + 1)]),
-              ])}
-              <p>
-                Use your own six labels per hole. The tutorial reports six
-                placements. Coordinates are unverified.
-              </p>
-              {s.slot &&
-                log
-                  .filter(
-                    (x) =>
-                      x.edition === edition &&
-                      x.hole === h.n &&
-                      x.slot === s.slot,
-                  )
-                  .slice(0, 3)
-                  .map((x, i) => (
-                    <p key={i}>
-                      {x.club} · {x.dots} dots · {x.wind} mph · {x.angle}° ·{" "}
-                      {x.actual || "—"} {x.unit} actual · {x.note}
-                    </p>
-                  ))}
-            </article>
-          )}
+          <article>
+            {select("slot", "Pin notebook", [
+              ["", "No pin assigned"],
+              ...range(6).map((i) => [String(i + 1), "Pin " + (i + 1)]),
+            ])}
+            <p>
+              Use your own six labels per hole. The tutorial reports six
+              placements. Coordinates are unverified.
+            </p>
+            {s.slot &&
+              log
+                .filter(
+                  (x) => currentShot(x) && x.hole === h.n && x.slot === s.slot,
+                )
+                .slice(0, 3)
+                .map((x, i) => (
+                  <p key={i}>
+                    {x.club} · {x.dots} dots · {x.wind} mph · {x.angle}° ·{" "}
+                    {x.actual || "—"} {x.unit} actual · {x.note}
+                  </p>
+                ))}
+          </article>
           <button
             className="primary"
             disabled={!valid}
@@ -1090,7 +1148,7 @@ function App() {
             <span>
               <Flag fill="currentColor" size={21} />
             </span>
-            Fairway
+            Fairway <small className="resortBadge">RESORT</small>
           </div>
           <nav>
             {nav.map(([title, Icon], i) => (
@@ -1117,9 +1175,9 @@ function App() {
       {
         [
           plan,
-          <Guide choose={choose} holes={holes} />,
+          <Guide {...{ choose, bag, unit }} />,
           <Log log={log} setLog={setLog} />,
-          <Settings {...{ bag, setBag, unit, setUnit }} />,
+          <Settings {...{ bag, setBag, unit, setUnit, toggleWood }} />,
         ][tab]
       }
       {form && (

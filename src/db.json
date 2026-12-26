@@ -5,420 +5,354 @@
       "p": 4,
       "t": "Opener",
       "y": 0,
-      "group": "Resort A / 1",
+      "group": "Resort / 1",
       "routes": [
         "First broad stripe, centered",
         "Middle of the longest connected stripe",
         "Leave a clear wedge lane to the flag"
       ],
-      "note": "Back-left cup example, 100 yd 9I approach. Wind level 3 NE, units unclear. [34]"
+      "note": "Use the center lane to leave a full approach. Recheck the cup stripe before measuring crosswind."
     },
     {
       "n": 2,
       "p": 3,
       "t": "Coastal drop",
       "y": 158,
-      "group": "Resort A / 2",
+      "group": "Resort / 2",
       "routes": [
         "Green center away from right cliff",
         "Inside edge of pin plateau",
         "Fly the cup line if the back is open"
       ],
-      "note": "157 yd calm 5I direct ace [23]. Check the drop before adding power. Right bunker and coast visible."
+      "note": "Check the drop and allow for release away from the right bunker and coast."
     },
     {
       "n": 3,
       "p": 5,
       "t": "Long roll",
       "y": 0,
-      "group": "Resort A / 3",
+      "group": "Resort / 3",
       "routes": [
         "Wide first landing strip",
         "Far side of first safe landing area",
         "Try the long run only with a clear exit"
       ],
-      "note": "Clam favored 11 mph N for the record line. Even then the long roll varied. [13,14]"
+      "note": "A low first bounce may run through the landing zone. Choose a higher approach with trouble behind."
     },
     {
       "n": 4,
       "p": 3,
       "t": "Sand by green",
       "y": 175,
-      "group": "Resort B / 1",
+      "group": "Resort / 4",
       "routes": [
         "Middle of green beyond sand",
         "Open side of the cup, avoid sand",
         "Stop near the back-center cup"
       ],
-      "note": "175 yd back-center 3I hard spin in calm [31]. Check actual tee distance. Bunker recovery shown in [1]."
+      "note": "Clear the sand first. For a back pin, measure the rear edge before planning pullback."
     },
     {
       "n": 5,
       "p": 5,
       "t": "Resort B long",
       "y": 0,
-      "group": "Resort B / 2",
+      "group": "Resort / 5",
       "routes": [
         "First continuous fairway",
         "End of the widest fairway section",
         "Extend only if shot two can reach"
       ],
-      "note": "Tailwind helps the two-shot plan. If the second landing dot falls short, choose a clean third. [14]"
+      "note": "Check the second carry before committing to two shots. Lay up if the first bounce would be short."
     },
     {
       "n": 6,
       "p": 4,
       "t": "Sloping finish",
       "y": 0,
-      "group": "Resort B / 3",
+      "group": "Resort / 6",
       "routes": [
         "Wide stripe with open view",
         "Leave a flat entry to the green",
         "Play for an uphill chip from the apron"
       ],
-      "note": "155 yd mid-left 5I hard spin example [35]. Read the final slope before releasing a chip."
+      "note": "Read the final slope first and leave an uphill putt when possible."
     },
     {
       "n": 7,
       "p": 4,
       "t": "Resort C opener",
       "y": 0,
-      "group": "Resort C / 1",
+      "group": "Resort / 7",
       "routes": [
         "Center of nearest clear lane",
         "Open side facing green",
         "Shorten across the inside only if clear"
       ],
-      "note": "Eagle required repeated attempts in one set of conditions [15]. Protect the approach angle."
+      "note": "Practice the left curve with driver before attempting the far fairway. See lesson 5."
     },
     {
       "n": 8,
       "p": 3,
-      "t": "Long iron or spoon",
+      "t": "Long iron approach",
       "y": 175,
-      "group": "Resort C / 2",
+      "group": "Resort / 8",
       "routes": [
         "Deepest clear green section",
         "Center of pin shelf",
-        "Try spoon release with room behind"
+        "Release toward the flag only with room behind"
       ],
-      "note": "Spoon ace reported [15]. A different back-middle 175 yd example uses hard 3I spin [32]. Do not combine them."
+      "note": "Compare a checked long iron with a running shot. Leave more space behind for release."
     },
     {
       "n": 9,
       "p": 5,
       "t": "Two full shots",
       "y": 0,
-      "group": "Resort C / 3",
+      "group": "Resort / 9",
       "routes": [
         "Wide first section",
         "Farthest clean second-shot lie",
         "Leave a full spinning iron to the green"
       ],
-      "note": "Two full shots with strong spin on the second worked on one seed [15]. Clam used a curve [13]."
+      "note": "Leave a clear second shot. Test the carry with wind before committing to the green."
     },
     {
       "n": 10,
       "p": 4,
       "t": "Straight bunker lane",
-      "y": 387,
-      "group": "Classic A / 1",
+      "y": 0,
+      "group": "Classic / 1",
       "routes": [
         "Center before paired sand",
         "Center stripe between sand edges",
         "Beyond the near sand only with clearance"
       ],
-      "note": "387 yd screen [1]. Right and left traps narrow the lane. Keep the second bounce on grass."
+      "note": "Paired bunkers pinch the lane. Keep both landing and release on grass."
     },
     {
       "n": 11,
       "p": 3,
       "t": "Tree backdrop",
       "y": 135,
-      "group": "Classic A / 2",
+      "group": "Classic / 2",
       "routes": [
         "Center green",
         "Clear side of flag",
         "Feed the cup from the high side"
       ],
-      "note": "135 yd curved spoon ace [26]. Front-left 137 yd spinning 5I is a separate setup [33]."
+      "note": "Check the backstop and favor the open half of the green when the wind pushes toward trees."
     },
     {
       "n": 12,
       "p": 5,
       "t": "Rough cutout",
       "y": 0,
-      "group": "Classic A / 3",
+      "group": "Classic / 3",
       "routes": [
         "Main striped fairway",
         "Main lane, leave a long clear second",
         "Small alternate patch if both edges fit"
       ],
-      "note": "A record run bypassed the shortcut and needed at most 255 m left for that bounce [16]. Check patch on map."
+      "note": "Compare the alternate patch with your normal line. A clean next shot matters more than a few extra yards."
     },
     {
       "n": 13,
       "p": 3,
       "t": "Short Classic B",
       "y": 145,
-      "group": "Classic B / 1",
+      "group": "Classic / 4",
       "routes": [
         "Middle of the green",
         "Same height band as cup",
         "Target the selected pin with a checked iron"
       ],
-      "note": "145 yd curved driver ace [27] is a specialty shot. Three pin positions reported [43]. Watch the hill."
+      "note": "Read the slope and aim for the same tier as the cup. Avoid a downhill recovery."
     },
     {
       "n": 14,
       "p": 5,
       "t": "Water dogleg",
       "y": 0,
-      "group": "Classic B / 2",
+      "group": "Classic / 5",
       "routes": [
         "Left lane clear of inside water",
         "Elbow center clear of left bunker",
         "Cut the inside water to far stripe"
       ],
-      "note": "Leave room for rightward drift. The rough and trees can block the next line. [1,17]"
+      "note": "Protect against drift toward the water. Stay clear of the rough and trees on the next line."
     },
     {
       "n": 15,
       "p": 4,
       "t": "River lane",
       "y": 0,
-      "group": "Classic B / 3",
+      "group": "Classic / 6",
       "routes": [
         "Stripe on bunker side away from river",
         "Open grass beside sand",
         "Extend along river only with stopping room"
       ],
-      "note": "Check far sand and water before a release. A flag attempt was inconsistent in [13]. Layout cue [37]."
+      "note": "Check both far sand and river before allowing a running finish."
     },
     {
       "n": 16,
       "p": 4,
       "t": "Three tree lanes",
       "y": 0,
-      "group": "Classic C / 1",
+      "group": "Classic / 7",
       "routes": [
         "Left fairway",
         "Middle gap only with an open exit",
         "Right gap or direct green on tested wind"
       ],
-      "note": "Player favors right in light or right-to-left, middle in left-to-right or tail, left in hard headwind [8]. Full driver N 12–14 m/s reported [18]."
+      "note": "Inspect the exit through the trees before choosing a lane. Take the open fairway in a strong headwind."
     },
     {
       "n": 17,
       "p": 3,
       "t": "Long zigzag",
       "y": 213,
-      "group": "Classic C / 2",
+      "group": "Classic / 8",
       "routes": [
         "Center of widest green depth",
         "Front half with room to roll",
         "Take direct line if full carry clears"
       ],
-      "note": "213 yd driver and 223 yd spoon aces [28,29]. A different seed used full 3I [13]. Never transfer power across them."
+      "note": "Check the actual tee distance. Compare carry and release before choosing a longer club."
     },
     {
       "n": 18,
       "p": 5,
       "t": "Island chain",
       "y": 0,
-      "group": "Classic C / 3",
+      "group": "Classic / 9",
       "routes": [
         "Center of nearest reachable island",
         "Middle of farthest island with margin",
         "Skip an island only with both edges covered"
       ],
-      "note": "Calm front-middle full 5I albatross tip lacks first landing coordinates [8]. Treat as second-shot lead only."
+      "note": "Check every water gap. Favor an island with a clear second shot and space to stop."
     },
     {
       "n": 19,
       "p": 4,
-      "t": "Split river",
-      "y": 378,
+      "t": "Left elbow",
+      "y": 366,
+      "note": "Reported 366 yd. The turn tightens near sand on the right. Map-based suggestions [49–51]. Check the live yardage.",
       "group": "Special / 1",
       "routes": [
-        "Near bank center",
-        "Spoon toward first safe stripe",
-        "Far bank only if the carry clears"
-      ],
-      "note": "378 and 381 yd screens [1]. Default spoon worked on one seed [19]. Do not trust a dot on the bank."
+        "Stop in the broad lane before the bend",
+        "Target the stripe left of the right trap",
+        "Cut inside only if a helping wind clears the corner"
+      ]
     },
     {
       "n": 20,
-      "p": 4,
-      "t": "Tree bounce",
-      "y": 0,
+      "p": 3,
+      "t": "Pond behind",
+      "y": 168,
+      "note": "Downhill with sand on both sides. Water punishes a long bounce. Map-based suggestions [49–51]. Check the live yardage.",
       "group": "Special / 2",
       "routes": [
-        "Wide lane away from trunk",
-        "Clear approach on open side of tree",
-        "Default line only if bounce clears tree"
-      ],
-      "note": "One near-tree bounce left a clean view [19]. A blocked next shot costs the benefit of extra length."
+        "Center of the front half",
+        "Land between the traps with room to roll",
+        "Check near the flag only with room behind"
+      ]
     },
     {
       "n": 21,
-      "p": 4,
-      "t": "Special finish",
-      "y": 0,
+      "p": 5,
+      "t": "Cliff elbow",
+      "y": 494,
+      "note": "Reported 492–496 yd. The approach turns right across water. Map-based suggestions [49–51]. Check the live yardage.",
       "group": "Special / 3",
       "routes": [
-        "Broadest continuous lane",
-        "Center stripe with iron access",
-        "Leave a familiar full iron yardage"
+        "Hold the broad left fairway",
+        "Open a long second shot from the elbow",
+        "Try for two only with a clear carry to the narrow green"
+      ]
+    },
+    {
+      "n": 22,
+      "p": 3,
+      "t": "Pond carry",
+      "y": 195,
+      "note": "Downhill over water. Check the far bank and left bunker. Map-based suggestions [49–51]. Check the live yardage.",
+      "group": "Special / 4",
+      "routes": [
+        "Take the widest center stripe beyond water",
+        "Land right of the left trap",
+        "Use a checked iron if it clears the bank"
+      ]
+    },
+    {
+      "n": 23,
+      "p": 5,
+      "t": "Waterfall bend",
+      "y": 0,
+      "note": "Plan three shots around the cliff. Check the bend before using driver.",
+      "group": "Special / 5",
+      "routes": [
+        "Follow the left lane around the bend",
+        "Stay left of right sand to open the narrow approach",
+        "Cut the bend only with verified clearance over the cliff"
+      ]
+    },
+    {
+      "n": 24,
+      "p": 4,
+      "t": "Split river",
+      "y": 0,
+      "group": "Special / 6",
+      "routes": [
+        "Near bank center",
+        "Aim along the first safe stripe",
+        "Far bank only if the carry clears"
       ],
-      "note": "Iron chip-in in [19]. A separate 115 yd eagle appears in [42]. No universal drive landmark verified."
+      "note": "Measure the far bank before trying the green. [49]"
+    },
+    {
+      "n": 25,
+      "p": 4,
+      "t": "Hourglass",
+      "y": 0,
+      "note": "Paired sand narrows the straight lane. Avoid finishing in the pinch.",
+      "group": "Special / 7",
+      "routes": [
+        "Stop before the pinch",
+        "Use the central stripe between traps",
+        "Carry both traps only with space to release"
+      ]
+    },
+    {
+      "n": 26,
+      "p": 3,
+      "t": "Target island",
+      "y": null,
+      "note": "Water surrounds this green. Enter the displayed distance to start. Map-based suggestions [49–51]. Check the live yardage.",
+      "group": "Special / 8",
+      "routes": [
+        "Aim at the island center",
+        "Clear the front lip and check the back edge",
+        "Play for the pin only with space on both sides"
+      ]
+    },
+    {
+      "n": 27,
+      "p": 5,
+      "t": "Volcano islands",
+      "y": 594,
+      "note": "Reported 594 yd. Check each water crossing and watch for trees blocking the next line. Map-based suggestions [49–51]. Check the live yardage.",
+      "group": "Special / 9",
+      "routes": [
+        "Center of the first island",
+        "Pick the widest stripe with a view of the next island",
+        "Skip a section only if the full water gap clears"
+      ]
     }
   ],
-  "aces": [
-    [2, 157, "Calm", "5I", "Direct", 23],
-    [4, null, "Unknown", "Unknown", "Compilation", 24],
-    [8, null, "Unknown", "Spoon", "Selected seed", 15],
-    [8, null, "Unknown", "Unknown", "Ace report", 25],
-    [11, 135, "11 mph", "Spoon", "Curved", 26],
-    [13, 145, "4 mph", "Driver", "Curved", 27],
-    [17, 213, "4 mph", "Driver", "Ace report", 28],
-    [17, 223, "N 16 mph", "Spoon", "Map N", 29],
-    [17, null, "Unknown", "3I", "Full power", 13],
-    [16, null, "N 12 m/s", "Driver", "Full power", 18],
-    [null, null, "29 mph", "Unknown", "Ranked report", 30]
-  ],
   "sources": [
-    [
-      1,
-      "Nintendo controls and minimap",
-      "https://www.nintendo.com/jp/ichikara/as8sa/index_en.html"
-    ],
-    [
-      2,
-      "Nintendo launch and 21 holes",
-      "https://www.nintendo.com/us/whatsnew/free-nintendo-switch-sports-update-adds-golf/"
-    ],
-    [
-      3,
-      "Nintendo update history",
-      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/58598/p/1095/c/950"
-    ],
-    [
-      4,
-      "JP controls, scoring and caps",
-      "https://switchsports-strategy.com/tips/golf_rookie_towin/"
-    ],
-    [
-      5,
-      "JP trajectory and spin strategy",
-      "https://switchsports-strategy.com/tips/golf_intermediate_towin/"
-    ],
-    [
-      6,
-      "Pin theories",
-      "https://www.reddit.com/r/NintendoSwitchSports/comments/10xgj7x"
-    ],
-    [
-      7,
-      "Special holes online",
-      "https://www.reddit.com/r/NintendoSwitchSports/comments/1g4nyxp"
-    ],
-    [
-      8,
-      "16 routes and 18 finish",
-      "https://www.reddit.com/r/NintendoSwitchSports/comments/1dofu12"
-    ],
-    [
-      9,
-      "Rank progression reports",
-      "https://www.reddit.com/r/NintendoSwitchSports/comments/1y43bue/just_got_to_rank_s_in_golf_what_happens_from_here/"
-    ],
-    [
-      10,
-      "Rank bar variability",
-      "https://www.reddit.com/r/SwitchSportsGolf/comments/12zjlhb"
-    ],
-    [
-      11,
-      "Point arithmetic",
-      "https://www.reddit.com/r/NintendoSwitchSports/comments/16dqsw8"
-    ],
-    [12, "Survival tracker", "https://switchsportsgolfstatstracker.com/"],
-    [13, "Clam 18 holes", "https://www.youtube.com/watch?v=qHaku5GRkPU"],
-    [14, "Clam Resort nine", "https://www.youtube.com/watch?v=Nb5Z8AIC-rs"],
-    [15, "Resort C", "https://www.youtube.com/watch?v=cOlFPCJiKCE"],
-    [16, "Classic A", "https://www.youtube.com/watch?v=dUEpnoj5oZY"],
-    [17, "Classic B", "https://www.youtube.com/watch?v=f6aLAK7AtVk"],
-    [18, "Classic C", "https://www.youtube.com/watch?v=iefdDe6l4_c"],
-    [19, "Special", "https://www.youtube.com/watch?v=WxPGmPv09Jg"],
-    [20, "Former record notes", "https://www.youtube.com/watch?v=yKwqDlRr6Fs"],
-    [21, "Classic nine", "https://www.youtube.com/watch?v=OYEmt67MJYc"],
-    [22, "Six par threes", "https://www.youtube.com/watch?v=07U1yGnEwsI"],
-    [23, "02 direct", "https://www.youtube.com/watch?v=18iuxU8Rwqs"],
-    [24, "04 compilation", "https://www.youtube.com/watch?v=mZaN-3X2zNg"],
-    [25, "08 ace", "https://www.youtube.com/watch?v=4SD8gqkFFMc"],
-    [26, "11 curved", "https://www.youtube.com/watch?v=_Ge32c2E7Kk"],
-    [27, "13 curved", "https://www.youtube.com/watch?v=-sA4DL-Ax_Y"],
-    [28, "17 driver", "https://www.youtube.com/watch?v=pgaQT6C05L4"],
-    [29, "17 spoon", "https://www.youtube.com/watch?v=evbv5upQDq4"],
-    [
-      30,
-      "Ranked 29 mph",
-      "https://www.reddit.com/r/NintendoSwitchSports/comments/1xhbkea/first_day_playing_ranked_golf/"
-    ],
-    [31, "04 Chinese lesson", "https://www.youtube.com/watch?v=XIw6Y4btW0A"],
-    [32, "08 Chinese lesson", "https://www.youtube.com/watch?v=ErNs989g8cg"],
-    [33, "11 Chinese lesson", "https://www.youtube.com/watch?v=lyzWn0L2eMY"],
-    [34, "01 Chinese lesson", "https://www.youtube.com/watch?v=DeqpVlENlho"],
-    [35, "06 Chinese lesson", "https://www.youtube.com/watch?v=CUr00Ixpun4"],
-    [
-      36,
-      "Legacy layout and pars only",
-      "https://w.atwiki.jp/wiisportsresort/pages/12.html"
-    ],
-    [
-      37,
-      "Legacy Classic landmarks only",
-      "https://gamefaqs.gamespot.com/wii/933010-wii-sports/faqs/46417"
-    ],
-    [
-      38,
-      "Discord listing only",
-      "https://top.gg/discord/servers/543763622984359944"
-    ],
-    [39, "Speedrun entry", "https://www.speedrun.com/nss/runs/y2kl0jjy"],
-    [
-      40,
-      "Japan Final Cup listing",
-      "https://switchsports-strategy.com/tornament/2025finalcup_result/"
-    ],
-    [
-      41,
-      "Nintendo ranks",
-      "https://www.nintendo.com/au/support/articles/how-to-update-nintendo-switch-sports/"
-    ],
-    [42, "21 chip-in", "https://www.youtube.com/watch?v=YQ5xsgmOVVk"],
-    [43, "13 pins", "https://www.youtube.com/watch?v=WMhLixdMi80"],
-    [
-      44,
-      "33 mph anecdote",
-      "https://www.reddit.com/r/NintendoSwitchSports/comments/zyp0zo"
-    ],
-    [
-      45,
-      "Chaptered offline footage index",
-      "https://www.youtube.com/watch?v=zXhHm9ItmfU"
-    ],
-    [
-      46,
-      "Game8 putting HUD",
-      "https://img.game8.co/4288864/2bce3dc772a85590f57b20839c3121a3.jpg/poster"
-    ],
-    [
-      47,
-      "Hole 2 HUD",
-      "https://blog-uploads.eneba.games/uploads/2025/09/nintendo-switch-sports-golf-match.jpg"
-    ],
     [
       48,
       "Nintendo · Resort golf",
@@ -439,6 +373,11 @@
       52,
       "NWN Aidan · seven mechanics",
       "https://www.youtube.com/watch?v=iHAGdN7Pv7A"
+    ],
+    [
+      53,
+      "Community · Resort club names and wind",
+      "https://switchsportsresort-wiki.wiki/guide/switch-sports-resort-golf-courses"
     ]
   ]
 }

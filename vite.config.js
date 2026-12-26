@@ -1,1 +1,5 @@
-export default { base: "./", build: { assetsInlineLimit: 200000 } };
+export default {
+  publicDir: false,
+  base: "./",
+  build: { assetsInlineLimit: 200000 },
+};

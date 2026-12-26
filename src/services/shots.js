@@ -44,7 +44,7 @@ export function solve(input, bag = clubs) {
     ({ carry: base, wind: rate, roll, canCheck, name }, i) => {
       if (input.mapY > 0 && input.mapDots > 0 && String(lock) === String(i))
         base = (4 * input.mapY) / input.mapDots;
-      const limit = cap(i, lie),
+      const limit = cap(i, lie, bag[i]),
         check =
           canCheck &&
           (spin === "Check" ||
@@ -77,6 +77,7 @@ export function solve(input, bag = clubs) {
       return {
         i,
         name,
+        canCheck,
         dots,
         limit,
         aim: (aim * 180) / Math.PI,
@@ -102,7 +103,13 @@ export function solve(input, bag = clubs) {
       };
     },
   );
-  return chooseClub(options, lie, lock);
+  return chooseClub(
+    options.filter(
+      (o) => bag[o.i].enabled !== false && clubs.some((c) => c.name === o.name),
+    ),
+    lie,
+    lock,
+  );
 }
 export function windBands(input, bag, i) {
   const bands = [];

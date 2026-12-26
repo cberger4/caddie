@@ -20,7 +20,7 @@ export function windRead(mph, angle, club) {
     "7I": [1.25, 2.5],
     "5I": [1.5, 3],
     "3I": [2, 3],
-    Spoon: [2, 3],
+    "3-Wood": [2, 3],
     Driver: [2, 3],
   }[club];
   const squares = range?.map(
