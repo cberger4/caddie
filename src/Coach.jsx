@@ -79,7 +79,7 @@ export function Squares({ s, shot }) {
       <b>
         {w.band} · level ≈ {w.level}
       </b>
-      　
+      <br />
       {!w.side ? (
         "No level-based side push"
       ) : !w.squares ? (
