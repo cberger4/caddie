@@ -27,6 +27,7 @@ import { resort as holes, migratePrefs } from "./services/courses";
 import { levels, launchRisk } from "./services/coaching";
 import { Lessons, Squares, Putting, Swing } from "./Coach";
 import { sources } from "./db.json";
+import { MatchNotes } from "./MatchNotes";
 import { MatchFilm } from "./MatchFilm";
 import Course from "./Course";
 import { clubs, lies, restoreBag, currentShot } from "./services/clubs";
@@ -246,6 +247,7 @@ function Guide({ choose, bag, unit }) {
               <p>
                 {h.group} · {h.note}
               </p>
+              <MatchNotes hole={h.n} />
               {h.routes.map((r, i) => (
                 <p key={i}>
                   <b>{modes[i]}</b>　{r}
@@ -1121,6 +1123,7 @@ function App() {
               <MapPin /> {h.group}
             </h2>
             <p>{h.note}</p>
+            <MatchNotes hole={h.n} wind={s.wind} />
             <MatchFilm hole={h.n} wind={s.wind} />
             {!green && shot && (
               <>

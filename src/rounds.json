@@ -1,0 +1,1998 @@
+{
+ "notes": [
+  {
+   "video": 9,
+   "id": "AXfeueQVO6w",
+   "seconds": 227,
+   "hole": 1,
+   "stage": "Approach",
+   "plan": "Aidan considered landing just over the fringe with a half-square right reference, then moving back left and adding pace. He wanted about 3.5 dots.",
+   "outcome": "He reported being about 0.1 dot short. The ball failed to clear the edge and missed left. Check carry before fine-tuning the line.",
+   "wind": 0
+  },
+  {
+   "video": 1,
+   "id": "YEWSrak7go8",
+   "seconds": 64,
+   "hole": 1,
+   "stage": "Approach",
+   "plan": "A 9I was visible with about 97 yd left. He used the fringe to release onto a flat section.",
+   "outcome": "The ball rolled just left for a tap-in birdie. The fringe was a viable landing surface here.",
+   "wind": 9
+  },
+  {
+   "video": 6,
+   "id": "fdf8BKohhHw",
+   "seconds": 1699,
+   "hole": 2,
+   "stage": "Tee",
+   "plan": "Starting at his calm reference, he counted five double stripes at 11 mph, about ten single squares. He wanted a little under 3.5 dots.",
+   "outcome": "He missed left and short. This is a failed calibration example. Do not add those ten squares to the app correction.",
+   "wind": 11
+  },
+  {
+   "video": 10,
+   "id": "pqWQmLFcrjE",
+   "seconds": 52,
+   "hole": 3,
+   "stage": "Second shot",
+   "plan": "He aimed just left of the tree on the right to leave a bunker chip under 30 yd.",
+   "outcome": "The bunker left 28 yd. The chip did not spin back enough. He tapped in for birdie.",
+   "wind": 4
+  },
+  {
+   "video": 1,
+   "id": "YEWSrak7go8",
+   "seconds": 655,
+   "hole": 3,
+   "stage": "Chip",
+   "plan": "Two dots, normal release, using several short bounces.",
+   "outcome": "The ball skimmed and just missed. He tapped in for birdie.",
+   "wind": 6
+  },
+  {
+   "video": 6,
+   "id": "fdf8BKohhHw",
+   "seconds": 1410,
+   "hole": 4,
+   "stage": "Tee",
+   "plan": "Diagonal wind and a right pin. He played for movement left, then a return toward the cup.",
+   "outcome": "The ball spun back in for an ace. The transcript confirms the return path, not the exact power.",
+   "wind": 17
+  },
+  {
+   "video": 7,
+   "id": "I2_CPAQISZQ",
+   "seconds": 817,
+   "hole": 4,
+   "stage": "Tee",
+   "plan": "He switched to 3I and called for just over three dots.",
+   "outcome": "He struck the flag and deflected off the green. Leave space on the exit side of the flag.",
+   "wind": 9
+  },
+  {
+   "video": 13,
+   "id": "CEU8ZMkpSmw",
+   "seconds": 1163,
+   "hole": 5,
+   "stage": "Tee",
+   "plan": "He reduced the drive to about 3.8 dots to stay on the short diagonal strip.",
+   "outcome": "The shot finished safely on the shorter side. Use this as a layup example.",
+   "wind": 22
+  },
+  {
+   "video": 5,
+   "id": "_7oFEpP9nis",
+   "seconds": 119,
+   "hole": 6,
+   "stage": "Tee",
+   "plan": "For a front-right pin he chose a full 3-Wood to leave an opening.",
+   "outcome": "The follow-up relied on a kick right. The rough sent it straight instead.",
+   "wind": 6
+  },
+  {
+   "video": 6,
+   "id": "fdf8BKohhHw",
+   "seconds": 760,
+   "hole": 6,
+   "stage": "Approach",
+   "plan": "He changed from 5I to 3I and aimed for roughly 3.1 dots into a diagonal wind.",
+   "outcome": "The ball barely came back. A headwind did not guarantee rollback.",
+   "wind": 6
+  },
+  {
+   "video": 1,
+   "id": "YEWSrak7go8",
+   "seconds": 1373,
+   "hole": 6,
+   "stage": "Approach",
+   "plan": "About 2.7 dots toward the front section. The display showed 7I.",
+   "outcome": "The ball kicked around and checked slightly uphill, leaving a makeable putt.",
+   "wind": 15
+  },
+  {
+   "video": 7,
+   "id": "I2_CPAQISZQ",
+   "seconds": 1507,
+   "hole": 7,
+   "stage": "Approach",
+   "plan": "He called for about 3.8 dots and allowed for strong left drift. The display showed 3I.",
+   "outcome": "The fairway bounce and slight return left a tap-in birdie after a narrow miss right.",
+   "wind": 24
+  },
+  {
+   "video": 3,
+   "id": "tL7zhjgaTIo",
+   "seconds": 236,
+   "hole": 8,
+   "stage": "Tee",
+   "plan": "He used just under three dots with spin to limit the leave in a helping wind.",
+   "outcome": "The bounce went sharply right but spin kept the birdie putt short.",
+   "wind": 6
+  },
+  {
+   "video": 12,
+   "id": "8RmgZgA-NYI",
+   "seconds": 145,
+   "hole": 8,
+   "stage": "Tee",
+   "plan": "He chose 5I just above three dots and aimed well left against the strong crosswind.",
+   "outcome": "The flag interrupted the intended return. This is a collision example.",
+   "wind": 33
+  },
+  {
+   "video": 13,
+   "id": "CEU8ZMkpSmw",
+   "seconds": 1003,
+   "hole": 8,
+   "stage": "Tee",
+   "plan": "He tried a stronger 5I swing around 3.7 dots.",
+   "outcome": "The ball moved much too far right. Recheck the sideways component before copying this setup.",
+   "wind": 20
+  },
+  {
+   "video": 2,
+   "id": "jpq-_MHGJo8",
+   "seconds": 213,
+   "hole": 9,
+   "stage": "Tee",
+   "plan": "He started the hook just left of the central pine trunk. The ball initially travels straight before it bends.",
+   "outcome": "He opened the lower fairway. Keep the initial flight clear even if the wind favors the turn.",
+   "wind": 29
+  },
+  {
+   "video": 9,
+   "id": "AXfeueQVO6w",
+   "seconds": 144,
+   "hole": 9,
+   "stage": "Approach",
+   "plan": "He wanted about 3.5 dots with substantial spin to come down the slope. A 7I was visible.",
+   "outcome": "The ball hit the flag and nearly fell. The collision obscures the intended return.",
+   "wind": 22
+  },
+  {
+   "video": 10,
+   "id": "pqWQmLFcrjE",
+   "seconds": 331,
+   "hole": 10,
+   "stage": "Approach",
+   "plan": "He kept the drive at default for a repeatable second shot from the same tee and wind. He then tried 7I around 3.2 dots.",
+   "outcome": "The bounce went right and the return missed left. Compare the tee and the wind before relying on this drive.",
+   "wind": 9
+  },
+  {
+   "video": 13,
+   "id": "CEU8ZMkpSmw",
+   "seconds": 454,
+   "hole": 10,
+   "stage": "Tee",
+   "plan": "He shortened the drive deliberately to leave a fuller 7I with more room to produce spin.",
+   "outcome": "The drive reached the desired light stripe. This is a setup choice, not a maximum-distance line.",
+   "wind": 6
+  },
+  {
+   "video": 5,
+   "id": "_7oFEpP9nis",
+   "seconds": 875,
+   "hole": 11,
+   "stage": "Tee",
+   "plan": "For a front pin he changed to 5I and used the front fringe to redirect the ball.",
+   "outcome": "It rolled back left into the cup. He described the 5I as an unfamiliar choice.",
+   "wind": 9
+  },
+  {
+   "video": 3,
+   "id": "tL7zhjgaTIo",
+   "seconds": 284,
+   "hole": 11,
+   "stage": "Tee",
+   "plan": "He reported about 2.5 dots or a little more, expecting the ball to return from pin height.",
+   "outcome": "The kick went the wrong way and there was little return. The ace mentioned next belonged to Anderson.",
+   "wind": 11
+  },
+  {
+   "video": 6,
+   "id": "fdf8BKohhHw",
+   "seconds": 227,
+   "hole": 12,
+   "stage": "Second shot",
+   "plan": "He chose a full 3I and wanted backspin.",
+   "outcome": "He said he underhit it. The ball still left an eagle putt that he made.",
+   "wind": 4
+  },
+  {
+   "video": 10,
+   "id": "pqWQmLFcrjE",
+   "seconds": 676,
+   "hole": 13,
+   "stage": "Tee",
+   "plan": "He tried a spinning 5I around the right side of the cup.",
+   "outcome": "He blamed the weak return on the tailwind. He identified another player's successful shot as a possible 7I. Treat that identification as uncertain.",
+   "wind": 4
+  },
+  {
+   "video": 9,
+   "id": "AXfeueQVO6w",
+   "seconds": 1174,
+   "hole": 14,
+   "stage": "Approach",
+   "plan": "He tried to hop a driver over the bunker after a poor drive.",
+   "outcome": "The ball landed in sand. Require first-bounce clearance when the bunker is on the intended line.",
+   "wind": 4
+  },
+  {
+   "video": 4,
+   "id": "v0JGkTo5U0w",
+   "seconds": 1048,
+   "hole": 14,
+   "stage": "Approach",
+   "plan": "He called for 3.5 dots into a 2 mph headwind. A 3I was visible.",
+   "outcome": "He liked the power but missed left. Avoid increasing power to fix a lateral miss.",
+   "wind": 2
+  },
+  {
+   "video": 13,
+   "id": "CEU8ZMkpSmw",
+   "seconds": 158,
+   "hole": 15,
+   "stage": "Tee",
+   "plan": "In calm conditions he moved the drive slightly right for a full 9I inside 100 yd.",
+   "outcome": "He left 98 yd, then reported underhitting the approach and catching the flag.",
+   "wind": 0
+  },
+  {
+   "video": 4,
+   "id": "v0JGkTo5U0w",
+   "seconds": 963,
+   "hole": 15,
+   "stage": "Approach",
+   "plan": "He targeted roughly 2.5 dots with 3I.",
+   "outcome": "The ball stayed on line and finished about five feet short. He described the wind inconsistently.",
+   "wind": 13
+  },
+  {
+   "video": 4,
+   "id": "v0JGkTo5U0w",
+   "seconds": 563,
+   "hole": 16,
+   "stage": "Tee",
+   "plan": "The crosswind line brought a tree into play.",
+   "outcome": "He clipped the tree and had to chip. Favor a gap with space on the downwind side.",
+   "wind": 20
+  },
+  {
+   "video": 2,
+   "id": "jpq-_MHGJo8",
+   "seconds": 328,
+   "hole": 17,
+   "stage": "Tee",
+   "plan": "In calm conditions he tried full driver three yards right of the cup line to allow for a left kick.",
+   "outcome": "He missed left and attributed it to the tee position. A different tee can change both reach and bounce.",
+   "wind": 0
+  },
+  {
+   "video": 8,
+   "id": "IBru6f8jedM",
+   "seconds": 119,
+   "hole": 18,
+   "stage": "Second shot",
+   "plan": "He declined the island-green carry in heavy wind and used the intermediate island to play the hole in three stages.",
+   "outcome": "He protected a birdie. Compare the cost of water with the need for eagle.",
+   "wind": 31
+  },
+  {
+   "video": 7,
+   "id": "I2_CPAQISZQ",
+   "seconds": 1624,
+   "hole": 18,
+   "stage": "Approach",
+   "plan": "He debated 5I versus a running 3I and targeted about 3.4 dots with 3I.",
+   "outcome": "He was on line but short. A running approach still needs enough first-bounce distance.",
+   "wind": 2
+  },
+  {
+   "video": 2,
+   "id": "jpq-_MHGJo8",
+   "seconds": 60,
+   "hole": 19,
+   "stage": "Approach",
+   "plan": "Uphill to the right pin from about 148 yd. He chose 5I, targeting roughly 3.7 dots with wind in his face.",
+   "outcome": "The ball kicked left and dropped for eagle. He described the adjustment as a guess.",
+   "wind": 11
+  },
+  {
+   "video": 1,
+   "id": "YEWSrak7go8",
+   "seconds": 743,
+   "hole": 19,
+   "stage": "Approach",
+   "plan": "He tried just over three dots with a helping wind.",
+   "outcome": "A left kick followed by a right kick fooled him. He saw different misses from green-first and fairway-first landings.",
+   "wind": 9
+  },
+  {
+   "video": 7,
+   "id": "I2_CPAQISZQ",
+   "seconds": 49,
+   "hole": 20,
+   "stage": "Tee",
+   "plan": "He changed from the displayed 3I to 3-Wood for a running shot.",
+   "outcome": "His ball bounced and rolled in for an ace. The earlier ace call was another player.",
+   "wind": 6
+  },
+  {
+   "video": 6,
+   "id": "fdf8BKohhHw",
+   "seconds": 639,
+   "hole": 20,
+   "stage": "Tee",
+   "plan": "He judged about 2.4 dots with 3-Wood.",
+   "outcome": "He narrowly missed right. This is a separate wind and pin setup from the ace.",
+   "wind": 4
+  },
+  {
+   "video": 6,
+   "id": "fdf8BKohhHw",
+   "seconds": 1239,
+   "hole": 21,
+   "stage": "Approach",
+   "plan": "He targeted about 1.5 yd right, trying to carry the fringe and reach the middle-left pin.",
+   "outcome": "He estimated a 2.5 yd kick left. He described a gentler bounce for the back-left pin.",
+   "wind": 0
+  },
+  {
+   "video": 12,
+   "id": "8RmgZgA-NYI",
+   "seconds": 474,
+   "hole": 21,
+   "stage": "Approach",
+   "plan": "He revised his target from 3.6 to about 3.65 dots and described aiming 2.5 yd right. A 3-Wood was visible.",
+   "outcome": "The ball rolled out and missed by a substantial margin. Compare the landing tier before using the offset.",
+   "wind": 2
+  },
+  {
+   "video": 1,
+   "id": "YEWSrak7go8",
+   "seconds": 1160,
+   "hole": 22,
+   "stage": "Tee",
+   "plan": "Downhill and downwind toward the back-right pin, he wanted just under three dots.",
+   "outcome": "He reported overpowering the shot and faced a difficult short recovery putt.",
+   "wind": 13
+  },
+  {
+   "video": 8,
+   "id": "IBru6f8jedM",
+   "seconds": 424,
+   "hole": 22,
+   "stage": "Tee",
+   "plan": "He played for leftward movement followed by a kick right.",
+   "outcome": "He nearly holed it. Another ball bounced straighter from the fringe. Avoid assuming a fixed kick.",
+   "wind": 22
+  },
+  {
+   "video": 1,
+   "id": "YEWSrak7go8",
+   "seconds": 138,
+   "hole": 23,
+   "stage": "Second shot",
+   "plan": "He tried a reduced driver hook around the tree.",
+   "outcome": "The ball clipped the tree and finished in sand. Leave more clearance than the visible branches suggest.",
+   "wind": 22
+  },
+  {
+   "video": 13,
+   "id": "CEU8ZMkpSmw",
+   "seconds": 85,
+   "hole": 23,
+   "stage": "Recovery",
+   "plan": "He tried to save birdie after a full hook with a bunker in play.",
+   "outcome": "Another tree contact led to par. He advised ruling out that hook when the bunker blocks the route.",
+   "wind": 6
+  },
+  {
+   "video": 8,
+   "id": "IBru6f8jedM",
+   "seconds": 1210,
+   "hole": 23,
+   "stage": "Recovery",
+   "plan": "He selected a 3-Wood under one dot to roll forward while preserving the angle over the tree.",
+   "outcome": "Extra release put the bunker back in play. Check the stopping zone even on a short punch.",
+   "wind": 4
+  },
+  {
+   "video": 1,
+   "id": "YEWSrak7go8",
+   "seconds": 1070,
+   "hole": 24,
+   "stage": "Approach",
+   "plan": "From 196 yd to the back pin he wanted a reduced shot landing on the fairway short of the mound. A 3I was visible.",
+   "outcome": "He cleared the fringe with a good bounce but still faced a tricky putt.",
+   "wind": 0
+  },
+  {
+   "video": 10,
+   "id": "pqWQmLFcrjE",
+   "seconds": 1149,
+   "hole": 25,
+   "stage": "Approach",
+   "plan": "In calm conditions he tried about 3.7 dots with a 9I toward the front edge.",
+   "outcome": "It caught the fringe and stopped short. Do not count on spin to climb the slope.",
+   "wind": 0
+  },
+  {
+   "video": 5,
+   "id": "_7oFEpP9nis",
+   "seconds": 1497,
+   "hole": 26,
+   "stage": "Tee",
+   "plan": "In calm conditions he aimed one yard right with slightly less than full power.",
+   "outcome": "The ball rolled back and missed. He suggested three quarters of a yard right afterward. That correction remains untested.",
+   "wind": 0
+  },
+  {
+   "video": 8,
+   "id": "IBru6f8jedM",
+   "seconds": 908,
+   "hole": 26,
+   "stage": "Recovery",
+   "plan": "He expected the 4 mph wind to slow the shot, but it finished off the green.",
+   "outcome": "A fringe putt caught the flag for birdie. His opponent's missed putt ran down the slope.",
+   "wind": 4
+  },
+  {
+   "video": 2,
+   "id": "jpq-_MHGJo8",
+   "seconds": 442,
+   "hole": 27,
+   "stage": "Approach",
+   "plan": "His roughly 3.5-dot approach missed the upslope needed to check the ball.",
+   "outcome": "He faced a double break and made the birdie putt using just over two dots.",
+   "wind": 11
+  },
+  {
+   "video": 13,
+   "id": "CEU8ZMkpSmw",
+   "seconds": 567,
+   "hole": 27,
+   "stage": "Approach",
+   "plan": "He aimed beyond the crest with about 3.8 dots. A 3I was visible.",
+   "outcome": "The ball caught the top and checked much harder than expected. Plan around the crest.",
+   "wind": 4
+  }
+ ],
+ "clips": [
+  [
+   1,
+   "YEWSrak7go8",
+   1,
+   0,
+   9
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   23,
+   110,
+   22
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   11,
+   210,
+   11
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   12,
+   310,
+   11
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   25,
+   400,
+   31
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   4,
+   490,
+   4
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   8,
+   540,
+   24
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   3,
+   600,
+   6
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   19,
+   710,
+   9
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   9,
+   800,
+   29
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   2,
+   910,
+   2
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   15,
+   970,
+   2
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   24,
+   1050,
+   0
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   22,
+   1140,
+   13
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   18,
+   1210,
+   0
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   17,
+   1290,
+   24
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   6,
+   1340,
+   15
+  ],
+  [
+   1,
+   "YEWSrak7go8",
+   14,
+   1420,
+   20
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   19,
+   0,
+   11
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   20,
+   120,
+   2
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   9,
+   190,
+   29
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   17,
+   320,
+   0
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   27,
+   370,
+   11
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   10,
+   480,
+   0
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   21,
+   560,
+   6
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   15,
+   630,
+   0
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   2,
+   710,
+   2
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   6,
+   780,
+   4
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   11,
+   860,
+   9
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   18,
+   910,
+   26
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   8,
+   1010,
+   17
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   23,
+   1100,
+   4
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   7,
+   1210,
+   24
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   4,
+   1300,
+   11
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   3,
+   1360,
+   11
+  ],
+  [
+   2,
+   "jpq-_MHGJo8",
+   25,
+   1460,
+   9
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   15,
+   0,
+   4
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   9,
+   100,
+   22
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   8,
+   220,
+   6
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   11,
+   270,
+   11
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   25,
+   330,
+   6
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   5,
+   410,
+   9
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   13,
+   500,
+   11
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   27,
+   560,
+   11
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   19,
+   710,
+   2
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   6,
+   770,
+   13
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   21,
+   900,
+   4
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   17,
+   980,
+   26
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   10,
+   1050,
+   11
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   2,
+   1110,
+   4
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   12,
+   1170,
+   6
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   23,
+   1250,
+   2
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   24,
+   1340,
+   22
+  ],
+  [
+   3,
+   "tL7zhjgaTIo",
+   4,
+   1430,
+   20
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   10,
+   0,
+   0
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   3,
+   100,
+   4
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   11,
+   190,
+   2
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   27,
+   270,
+   22
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   7,
+   410,
+   20
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   13,
+   480,
+   4
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   16,
+   540,
+   20
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   20,
+   630,
+   6
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   5,
+   690,
+   6
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   4,
+   800,
+   6
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   18,
+   870,
+   20
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   15,
+   940,
+   13
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   14,
+   1040,
+   2
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   25,
+   1100,
+   31
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   17,
+   1180,
+   20
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   1,
+   1270,
+   2
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   8,
+   1330,
+   11
+  ],
+  [
+   4,
+   "v0JGkTo5U0w",
+   21,
+   1410,
+   6
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   13,
+   0,
+   17
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   6,
+   110,
+   6
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   3,
+   220,
+   6
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   2,
+   330,
+   2
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   23,
+   420,
+   13
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   10,
+   540,
+   2
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   9,
+   620,
+   33
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   1,
+   770,
+   2
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   11,
+   850,
+   9
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   7,
+   940,
+   4
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   17,
+   1030,
+   33
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   21,
+   1110,
+   9
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   4,
+   1200,
+   22
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   25,
+   1270,
+   15
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   14,
+   1400,
+   20
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   26,
+   1490,
+   0
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   24,
+   1560,
+   0
+  ],
+  [
+   5,
+   "_7oFEpP9nis",
+   12,
+   1660,
+   2
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   17,
+   0,
+   11
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   15,
+   120,
+   9
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   12,
+   210,
+   4
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   11,
+   300,
+   2
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   7,
+   380,
+   0
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   27,
+   470,
+   29
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   20,
+   610,
+   4
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   6,
+   710,
+   6
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   14,
+   810,
+   17
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   19,
+   910,
+   9
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   8,
+   1000,
+   33
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   3,
+   1100,
+   4
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   21,
+   1190,
+   0
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   16,
+   1300,
+   33
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   4,
+   1400,
+   17
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   18,
+   1470,
+   24
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   10,
+   1610,
+   0
+  ],
+  [
+   6,
+   "fdf8BKohhHw",
+   2,
+   1690,
+   11
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   20,
+   0,
+   6
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   27,
+   100,
+   26
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   1,
+   270,
+   4
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   15,
+   350,
+   4
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   13,
+   460,
+   6
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   23,
+   510,
+   4
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   12,
+   620,
+   4
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   24,
+   710,
+   6
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   4,
+   800,
+   9
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   16,
+   880,
+   22
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   21,
+   990,
+   9
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   17,
+   1080,
+   13
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   6,
+   1130,
+   4
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   9,
+   1240,
+   11
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   8,
+   1340,
+   29
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   2,
+   1410,
+   4
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   7,
+   1470,
+   24
+  ],
+  [
+   7,
+   "I2_CPAQISZQ",
+   18,
+   1580,
+   2
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   20,
+   0,
+   11
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   18,
+   80,
+   31
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   6,
+   210,
+   15
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   1,
+   310,
+   4
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   22,
+   400,
+   22
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   14,
+   490,
+   22
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   2,
+   580,
+   11
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   9,
+   650,
+   33
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   19,
+   790,
+   6
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   26,
+   880,
+   4
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   21,
+   960,
+   0
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   7,
+   1080,
+   4
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   23,
+   1180,
+   4
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   24,
+   1300,
+   9
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   8,
+   1380,
+   31
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   15,
+   1460,
+   4
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   3,
+   1550,
+   11
+  ],
+  [
+   8,
+   "IBru6f8jedM",
+   4,
+   1650,
+   6
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   11,
+   0,
+   11
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   9,
+   90,
+   22
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   1,
+   210,
+   0
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   16,
+   290,
+   22
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   12,
+   380,
+   9
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   2,
+   460,
+   4
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   4,
+   550,
+   15
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   23,
+   630,
+   6
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   25,
+   740,
+   4
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   17,
+   850,
+   11
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   5,
+   940,
+   15
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   10,
+   1040,
+   2
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   14,
+   1120,
+   4
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   26,
+   1230,
+   26
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   6,
+   1320,
+   2
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   21,
+   1410,
+   4
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   15,
+   1520,
+   0
+  ],
+  [
+   9,
+   "AXfeueQVO6w",
+   8,
+   1590,
+   0
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   3,
+   0,
+   4
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   15,
+   110,
+   9
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   26,
+   180,
+   4
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   2,
+   240,
+   4
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   10,
+   320,
+   9
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   9,
+   400,
+   26
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   24,
+   510,
+   15
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   5,
+   590,
+   20
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   13,
+   670,
+   4
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   27,
+   730,
+   20
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   16,
+   860,
+   4
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   8,
+   920,
+   9
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   12,
+   980,
+   6
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   17,
+   1060,
+   33
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   25,
+   1120,
+   0
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   11,
+   1200,
+   11
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   23,
+   1260,
+   17
+  ],
+  [
+   10,
+   "pqWQmLFcrjE",
+   1,
+   1370,
+   9
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   9,
+   0,
+   15
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   8,
+   130,
+   33
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   7,
+   200,
+   4
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   10,
+   300,
+   4
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   17,
+   370,
+   29
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   21,
+   450,
+   2
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   13,
+   540,
+   null
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   16,
+   590,
+   2
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   12,
+   650,
+   2
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   25,
+   730,
+   2
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   5,
+   800,
+   11
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   2,
+   890,
+   11
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   20,
+   950,
+   9
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   18,
+   1020,
+   33
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   1,
+   1090,
+   4
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   14,
+   1170,
+   15
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   15,
+   1250,
+   22
+  ],
+  [
+   12,
+   "8RmgZgA-NYI",
+   11,
+   1330,
+   2
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   23,
+   0,
+   6
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   15,
+   150,
+   0
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   20,
+   210,
+   null
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   17,
+   270,
+   22
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   9,
+   340,
+   26
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   10,
+   440,
+   6
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   27,
+   520,
+   4
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   19,
+   630,
+   0
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   26,
+   700,
+   24
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   14,
+   790,
+   0
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   6,
+   870,
+   4
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   13,
+   950,
+   4
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   8,
+   1000,
+   20
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   7,
+   1060,
+   33
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   5,
+   1150,
+   22
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   1,
+   1250,
+   11
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   12,
+   1320,
+   0
+  ],
+  [
+   13,
+   "CEU8ZMkpSmw",
+   2,
+   1400,
+   2
+  ]
+ ]
+}

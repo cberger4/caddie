@@ -47,3 +47,7 @@ This project is unaffiliated with Nintendo.
 ## NWN Aidan preview evidence
 
 The Guide and hole pages link nine Resort ace sequences. The observed result banners came from 320 × 180 YouTube storyboards sampled every ten seconds. The last visible club may precede a switch, and the purple bar is only an estimate. These are reference observations. The solver never imports the examples. One World Cup video with an older club interface was excluded. All 16 wind presets appeared in sampled match displays. Speeds above 33 mph remain possible as model stress tests without a tutorial level. The samples do not establish the maximum wind, exact swing power or distance errors.
+
+### Ranked match notes
+
+Open a hole in Guide or the planner to compare 48 decisions across the 27 Resort holes. The 216 links index 12 NWN Aidan ranked rounds in submission order. Match 11 used another interface and is excluded. Timestamps are approximate. Notes summarize commentary alongside sampled previews. Wind sorting only compares speeds. A stated target, practice bar and actual impact may differ. These observations do not fit or override the distance model.
